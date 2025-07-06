@@ -12,6 +12,7 @@ asteroid-dodge/
 │   ├── components/ -> общие компоненты для всего приложения в целом
 │   │   ├── Header.jsx
 │   │   └── Footer.jsx
+│   ├── layouts/ -> шаблоны для страниц
 │   ├── pages/
 │   │   ├── /home
 |   |   ├── /game
